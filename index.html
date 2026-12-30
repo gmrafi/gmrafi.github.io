@@ -1195,7 +1195,7 @@
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full max-w-7xl">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-10 items-start">
                 <!-- Left Column: Basic Information (2/3 width on lg, 1/2 on md) -->
-                <div class="md:col-span-1 lg:col-span-2 space-y-5 pt-4 md:pt-6">
+                <div class="md:col-span-1 lg:col-span-2 space-y-5 pt-4 md:pt-6 min-w-0">
                     <!-- Name & Single-row Core Identity Strips -->
                     <div>
                         <h1 class="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight animate-fade-in" style="font-family: 'Roboto', sans-serif; font-weight: 900;" itemprop="name">
@@ -1203,15 +1203,15 @@
                             <span class="md:inline text-[#4E6AFF]">Rafi</span>
                         </h1>
 
-                        <!-- Core Identities (Directly below name, single row side-by-side, no paragraph wrapping) -->
-                        <div class="flex items-center gap-2 sm:gap-2.5 flex-nowrap overflow-x-auto no-scrollbar whitespace-nowrap mt-3 pt-1">
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#4E6AFF]/10 text-[#4E6AFF] border border-[#4E6AFF]/25 shrink-0 whitespace-nowrap">
+                        <!-- Core Identities -->
+                        <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 mt-3 pt-1">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#4E6AFF]/10 text-[#4E6AFF] border border-[#4E6AFF]/25">
                                 <i class="fas fa-flask text-xs"></i> Research Assistant &amp; Finance Student
                             </span>
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-gray-100 text-gray-800 border border-gray-200 shrink-0 whitespace-nowrap">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-gray-100 text-gray-800 border border-gray-200">
                                 <i class="fas fa-microscope text-xs text-[#4E6AFF]"></i> Undergraduate Researcher
                             </span>
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-gray-100 text-gray-800 border border-gray-200 shrink-0 whitespace-nowrap">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-gray-100 text-gray-800 border border-gray-200">
                                 <i class="fas fa-code text-xs text-[#0F7A4A]"></i> Web Developer
                             </span>
                         </div>
@@ -1219,7 +1219,7 @@
 
                     <!-- Bio -->
                     <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-2xl">
-                        <strong>Undergraduate Finance student</strong> at Army Institute of Business Administration (Affiliated with Bangladesh University of Professionals) operating at the intersection of <strong>FinTech research</strong>, <strong>academic data systems</strong>, and <strong>web architecture</strong>. Currently serving as the <strong>Institutional Research Assistant</strong> at Army IBA Sylhet alongside being a <strong>Founding Member</strong> at CFSBR.
+                        <strong>Undergraduate Finance student</strong> at Army Institute of Business Administration (Affiliated with Bangladesh University of Professionals) operating at the intersection of <strong>FinTech research</strong>, <strong>academic data systems</strong>, and <strong>scholarly publishing</strong>. Serving as the <strong>Institutional Research Assistant</strong> at Army IBA Sylhet, <strong>Founding Member</strong> at CFSBR, and <strong>Founder</strong> of <strong>Algorism Press</strong>.
                     </p>
 
                     <!-- Primary Affiliations (Stacked Vertically with tight gap) -->
@@ -1242,6 +1242,15 @@
                                 <div class="text-xs sm:text-sm text-gray-600">Founding Member &amp; Computational Research Lead • Dhaka, Bangladesh</div>
                             </div>
                         </div>
+                        <a href="https://algorismpress.com.bd" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 p-2.5 sm:p-3 rounded-xl bg-gray-50/80 border border-gray-100 hover:border-[#0F7A4A]/40 transition-colors group">
+                            <div class="w-12 h-12 rounded-lg bg-white border border-gray-200 p-1.5 flex items-center justify-center flex-shrink-0 shadow-sm overflow-hidden">
+                                <img src="photos/Institutional-logo/algorism-press-logo.svg" alt="Algorism Press Logo" class="max-w-full max-h-full object-contain">
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-gray-900 text-base leading-snug group-hover:text-[#0F7A4A] transition-colors">Algorism Press</div>
+                                <div class="text-xs sm:text-sm text-gray-600">Founder &amp; Publisher • Crossref Member (DOI Prefix: 10.83884) • Bangladesh</div>
+                            </div>
+                        </a>
                     </div>
 
                     <!-- Contact & Actions -->
@@ -1262,8 +1271,8 @@
                             <div class="inline-flex items-start gap-3 bg-[#F5F8FF] border border-[#DDE6FF] text-gray-700 px-4 py-2 rounded-xl shadow-sm">
                                 <i class="fas fa-calendar-check text-[#4E6AFF] mt-0.5"></i>
                                 <div class="text-xs leading-snug">
-                                    <div class="font-semibold text-gray-800">Website updated on September 2026</div>
-                                    <div class="text-gray-600">What is new: refreshed project highlights, FinEngine, and research publications.</div>
+                                    <div class="font-semibold text-gray-800">Website updated on December 2026</div>
+                                    <div class="text-gray-600">What is new: Algorism Press, Inside FinEngine (ISBN), ICPS 2026, ICBLL 2026 (SUST), Jalalabad Papers &amp; Prothom Alo MSEI feature.</div>
                                 </div>
                             </div>
                         </div>
@@ -1297,14 +1306,26 @@
 
                         <div class="space-y-3" id="highlights-visible">
                             <div class="flex overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
+                                <div class="w-1.5 flex-shrink-0 bg-[#0F7A4A]" aria-hidden="true"></div>
+                                <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
+                                    <div class="w-9 h-9 rounded-lg bg-[#0F7A4A]/15 flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-book text-[#0F7A4A]"></i>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">Algorism Press &amp; Inside FinEngine</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Launched publishing house (DOI 10.83884) &amp; co-authored book (ISBN 978-984-2273-00-1)</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
                                 <div class="w-1.5 flex-shrink-0 bg-indigo-500" aria-hidden="true"></div>
                                 <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
                                     <div class="w-9 h-9 rounded-lg bg-indigo-500/15 flex items-center justify-center flex-shrink-0">
-                                        <i class="fas fa-landmark text-indigo-600"></i>
+                                        <i class="fas fa-newspaper text-indigo-600"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">NAPD Research Grant 2025-26</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Deploying National Living Standard Index (MSEI) Digital Infrastructure • Ministry of Public Administration</div>
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">Prothom Alo MSEI Feature (Dec 2026)</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">National newspaper spotlight on SUST &amp; NAPD Minimum Survival Expenditure Index portal</div>
                                     </div>
                                 </div>
                             </div>
@@ -1312,23 +1333,11 @@
                                 <div class="w-1.5 flex-shrink-0 bg-violet-500" aria-hidden="true"></div>
                                 <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
                                     <div class="w-9 h-9 rounded-lg bg-violet-500/15 flex items-center justify-center flex-shrink-0">
-                                        <i class="fas fa-chart-line text-violet-600"></i>
+                                        <i class="fas fa-globe text-violet-600"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">SUST Research Grant</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Architecting Bayesian Econometric Data Portal for DSE Dividend-Volatility Analysis</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
-                                <div class="w-1.5 flex-shrink-0 bg-amber-500" aria-hidden="true"></div>
-                                <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
-                                    <div class="w-9 h-9 rounded-lg bg-amber-500/15 flex items-center justify-center flex-shrink-0">
-                                        <i class="fas fa-chart-bar text-amber-600"></i>
-                                    </div>
-                                    <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">BD MFS Inclusion Radar (v1.0.0 Alpha)</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Strategic Data Terminal for Fintech Ecosystem Analysis • CFSBR Intelligence • Launched January 2026</div>
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">ICBLL 2026 &amp; ICPS 2026 (SUST)</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Built ICBLL official bilingual site (126 papers) &amp; presented Asian cyber incidents study at ICPS</div>
                                     </div>
                                 </div>
                             </div>
@@ -1336,26 +1345,26 @@
 
                         <div id="highlights-more" class="hidden space-y-3 mt-3 pt-3 border-t border-dashed border-gray-200" aria-hidden="true">
                             <div class="flex overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
-                                <div class="w-1.5 flex-shrink-0 bg-rose-500" aria-hidden="true"></div>
+                                <div class="w-1.5 flex-shrink-0 bg-amber-500" aria-hidden="true"></div>
                                 <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
-                                    <div class="w-9 h-9 rounded-lg bg-rose-500/15 flex items-center justify-center flex-shrink-0">
-                                        <i class="fas fa-microphone text-rose-600"></i>
+                                    <div class="w-9 h-9 rounded-lg bg-amber-500/15 flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-check-double text-amber-600"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">ICCBM 2025 Presentation</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">2nd International Case Conference on Business and Management • BRAC University</div>
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">SAGE Open (JCR Q1) Verified Peer Review</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Verified on ORCID via Web of Science • Jalalabad Papers OJS 3.5 &amp; Crossref 10.68017</div>
                                     </div>
                                 </div>
                             </div>
                             <div class="flex overflow-hidden rounded-lg border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
-                                <div class="w-1.5 flex-shrink-0 bg-[#0F7A4A]" aria-hidden="true"></div>
+                                <div class="w-1.5 flex-shrink-0 bg-rose-500" aria-hidden="true"></div>
                                 <div class="flex items-start gap-3 p-3 flex-1 min-w-0">
-                                    <div class="w-9 h-9 rounded-lg bg-[#0F7A4A]/15 flex items-center justify-center flex-shrink-0">
-                                        <i class="fas fa-trophy text-[#0F7A4A]"></i>
+                                    <div class="w-9 h-9 rounded-lg bg-rose-500/15 flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-running text-rose-600"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">NASA Space Apps Challenge</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Global Nominee • Regional 1st Runner-Up • 2025</div>
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">TixEdge RaceTech (Marathon 2026)</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">800+ runners, 6-laptop booth verification &amp; 5,800+ public bib searches</div>
                                     </div>
                                 </div>
                             </div>
@@ -1366,8 +1375,8 @@
                                         <i class="fas fa-users text-sky-600"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <div class="font-semibold text-gray-900 text-sm leading-snug">WordCamp Dhaka 2025</div>
-                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">Volunteer &amp; Contributor</div>
+                                        <div class="font-semibold text-gray-900 text-sm leading-snug">WordCamp Sylhet 2026 &amp; AWS Builder</div>
+                                        <div class="text-xs text-gray-600 mt-0.5 leading-relaxed">200+ WordPress Polyglots translations &amp; 2nd year as AWS Community Builder</div>
                                     </div>
                                 </div>
                             </div>
@@ -1390,40 +1399,87 @@
             <h2 class="text-3xl sm:text-4xl font-bold text-[#4E6AFF] mb-8 text-center section-heading">About Me</h2>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
                 <!-- About Me Content -->
-                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-md border border-gray-200 card-hover">
+                <div class="bg-white p-6 sm:p-8 rounded-lg shadow-md border border-gray-200 card-hover min-w-0">
                     <h3 class="text-xl font-bold text-gray-900 mb-4">Background</h3>
                     <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-4">
-                        Undergraduate Finance student at <strong>Army Institute of Business Administration</strong> (BUP-affiliated) operating at the intersection of fintech research, academic data systems, and web architecture. Currently serving as the <strong>Institutional Research Assistant</strong> at Army IBA Sylhet alongside being a <strong>Founding Member</strong> at the Centre for Fintech & Strategic Business Research (CFSBR).
+                        Undergraduate Finance student at <strong>Army Institute of Business Administration</strong> (BUP-affiliated) operating at the intersection of fintech research, academic data systems, and scholarly publishing. Serving as the <strong>first Institutional Research Assistant in 12 years</strong> of Army IBA, Sylhet, <strong>Founding Member</strong> at the Centre for Fintech &amp; Strategic Business Research (CFSBR), and <strong>Founder</strong> of <strong>Algorism Press</strong>.
                     </p>
                     <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-6">
-                        Proven track record in building full-stack data terminals, administering ODK-based survey pipelines for national grants, and bridging econometric analysis with scalable digital solutions.
+                        Proven track record in engineering open-source computational finance tools (<strong>FinEngine</strong>), modernizing academic journals (<strong>Jalalabad Papers</strong> on OJS 3.5), administering survey pipelines for national grants, and publishing peer-reviewed research.
                     </p>
                     
-                    <h3 class="text-xl font-bold text-gray-900 mb-4">2025 Key Achievements</h3>
-                    <div class="space-y-3 text-sm sm:text-base">
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-trophy text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>NASA Space Apps Challenge:</strong> Global Nominee & Regional 1st Runner-Up with Team AIBA SpaceWeb</p>
+                    <!-- Key Achievements Slider (2026 & 2025) -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                        <h3 id="achievements-slider-heading" class="text-xl font-bold text-gray-900">2026 Key Achievements</h3>
+                        <div class="flex items-center gap-2" role="group" aria-label="Achievement Year Slider Controls">
+                            <button type="button" id="ach-btn-2026" class="px-3 py-1 rounded-full text-xs font-semibold bg-[#4E6AFF] text-white transition-colors" aria-pressed="true">2026</button>
+                            <button type="button" id="ach-btn-2025" class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors" aria-pressed="false">2025</button>
+                            <button type="button" id="ach-prev" class="w-8 h-8 rounded-full border border-gray-200 bg-white hover:border-[#4E6AFF] hover:text-[#4E6AFF] text-gray-600 flex items-center justify-center transition-colors" aria-label="Previous year achievements">
+                                <i class="fas fa-chevron-left text-xs"></i>
+                            </button>
+                            <button type="button" id="ach-next" class="w-8 h-8 rounded-full border border-gray-200 bg-white hover:border-[#4E6AFF] hover:text-[#4E6AFF] text-gray-600 flex items-center justify-center transition-colors" aria-label="Next year achievements">
+                                <i class="fas fa-chevron-right text-xs"></i>
+                            </button>
                         </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-microphone text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>ICCBM 2025:</strong> 3rd international conference presentation on AI-driven nano loans at 2nd International Case Conference on Business and Management</p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-leaf text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>ICCTASS 2025:</strong> Contributed research on sustainable energy policy frameworks</p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-book text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>ICFLEW 2025:</strong> Presented at inaugural International Conference on Financial Literacy & Economic Wellbeing</p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-running text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>AIBA Half Marathon:</strong> Developed complete digital infrastructure serving 850+ runners (167 GitHub commits)</p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fab fa-wordpress text-[#4E6AFF] mt-1"></i>
-                            <p class="text-gray-700"><strong>WordPress Community:</strong> Active volunteer at WordCamp Dhaka 2025 and contributor to open-source initiatives</p>
+                    </div>
+
+                    <div class="overflow-hidden relative">
+                        <div id="achievements-slider-track" class="flex transition-transform duration-300 ease-out" style="transform: translateX(0%);">
+                            <!-- Slide 1: 2026 Key Achievements -->
+                            <div class="w-full flex-shrink-0 space-y-3 text-sm sm:text-base" data-year="2026">
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-book-open text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>Algorism Press &amp; Inside FinEngine:</strong> Founded Algorism Press (Crossref 10.83884) and co-authored <em>Inside FinEngine</em> (ISBN 978-984-2273-00-1) alongside FinEngine (JS/TS, Python, MCP &amp; WP).</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-landmark text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>1st Army IBA Research Assistant in 12 Years:</strong> Appointed as Institutional Research Assistant of Army IBA, Sylhet; modernized <em>Jalalabad Papers</em> onto OJS 3.5 (Crossref 10.68017) and launched the Student Working Paper Series.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-globe text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>Springer Nature &amp; 6th International Conference:</strong> Published in Atlantis Press (Springer Nature), authored sole paper at ICSD 2026 (UIU), and presented at RCASBC 2026 (CU) &amp; ICPS 2026 (SUST).</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-medal text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>Scriptoria DU Silver Award &amp; Prothom Alo:</strong> Won 2nd Place at DU Research Proposal Fest 2026, launched 64-district GreenClaims survey, and MSEI SUST work featured in <em>Prothom Alo</em>.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-laptop-code text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>ICBLL 2026 (SUST) &amp; TixEdge RaceTech:</strong> Built SUST Bangla Dept's official bilingual site (126 papers) and engineered RaceTech for 800+ half-marathon runners &amp; 5,800+ bib searches.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>Peer Review &amp; Community:</strong> Verified peer review for <em>SAGE Open</em> (JCR Q1), WordCamp Sylhet 2026 volunteer, 200+ WordPress Polyglots translations, and AWS Community Builder (2nd year).</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2: 2025 Key Achievements -->
+                            <div class="w-full flex-shrink-0 space-y-3 text-sm sm:text-base" data-year="2025">
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-trophy text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>NASA Space Apps Challenge:</strong> Global Nominee &amp; Regional 1st Runner-Up with Team AIBA SpaceWeb</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-microphone text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>ICCBM 2025:</strong> 3rd international conference presentation on AI-driven nano loans at 2nd International Case Conference on Business and Management</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-leaf text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>ICCTASS 2025:</strong> Contributed research on sustainable energy policy frameworks</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-book text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>ICFLEW 2025:</strong> Presented at inaugural International Conference on Financial Literacy &amp; Economic Wellbeing</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-running text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>AIBA Half Marathon:</strong> Developed complete digital infrastructure serving 850+ runners (167 GitHub commits)</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fab fa-wordpress text-[#4E6AFF] mt-1"></i>
+                                    <p class="text-gray-700"><strong>WordPress Community:</strong> Active volunteer at WordCamp Dhaka 2025 and contributor to open-source initiatives</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1530,7 +1586,98 @@
                         Scholarly Publications &amp; Presentations
                     </h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Publication 1 (Newest - RCASBC 2026) -->
+                    <!-- Book Publication: Inside FinEngine -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#0F7A4A] hover:shadow-xl transition-all duration-300" itemscope itemtype="https://schema.org/Book">
+                        <meta itemprop="inLanguage" content="en" />
+                        <meta itemprop="isbn" content="978-984-2273-00-1" />
+                        <meta itemprop="publisher" content="Algorism Press" />
+                        <meta itemprop="datePublished" content="2027-01-01" />
+                        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <meta itemprop="name" content="Md Golam Mubasshir Rafi" />
+                            <meta itemprop="sameAs" content="https://orcid.org/0009-0007-4015-8354" />
+                        </div>
+                        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <meta itemprop="name" content="Afshara Tasneem Zoa" />
+                            <meta itemprop="sameAs" content="https://orcid.org/0009-0004-9322-8465" />
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#0F7A4A;color:white;">Book · Flagship Edition</span>
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#4E6AFF;color:white;">Open Access &amp; Print</span>
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#6366F1;color:white;">ISBN: 978-984-2273-00-1</span>
+                        </div>
+
+                        <h3 class="text-lg font-bold text-gray-900 mb-2 leading-tight hover:text-[#4E6AFF] transition-colors" itemprop="name">
+                            Inside FinEngine: A Computational Finance Notebook
+                        </h3>
+                        <p class="text-xs text-gray-500 mb-3 italic">Working Notes on Money, Loan Mathematics, Financial Software, and Practical Simulations</p>
+                        <p class="text-sm text-gray-600 mb-3">
+                            <i class="fas fa-users mr-2 text-[#4E6AFF]"></i>
+                            <a href="https://orcid.org/0009-0007-4015-8354"><span class="font-semibold text-gray-900 hover:text-[#4E6AFF]">Md Golam Mubasshir Rafi <img src="photos/ORCID-iD_icon_16x16.png" alt="ORCID iD" width="16" height="16" style="display:inline;margin-left:2px;vertical-align:middle;"></span></a>,
+                            <a href="https://orcid.org/0009-0004-9322-8465"><span class="text-gray-700 hover:text-[#4E6AFF]">Afshara Tasneem Zoa <img src="photos/ORCID-iD_icon_16x16.png" alt="ORCID iD" width="16" height="16" style="display:inline;margin-left:2px;vertical-align:middle;"></span></a>
+                        </p>
+                        <p class="text-sm text-gray-600 mb-2">
+                            <i class="fas fa-building-columns mr-2 text-[#0F7A4A]"></i>Algorism Press · The Open Notebook Series (No. 001)
+                        </p>
+                        <p class="text-sm text-gray-600 mb-2">
+                            <i class="fas fa-book mr-2 text-[#0F7A4A]"></i>98 Pages · 12 Chapters &amp; 5 Appendices · Ref: <span class="font-semibold text-gray-900">AP-ONS-2027-001</span>
+                        </p>
+                        <p class="text-sm text-gray-600 mb-4">
+                            <i class="fas fa-link mr-2 text-[#0F7A4A]"></i>DOI: <a href="https://doi.org/10.83884/algorismpress.9789842273001" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#4E6AFF] hover:underline">10.83884/algorismpress.9789842273001</a>
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-3 border-t border-gray-200">
+                            <a href="https://www.algorismpress.com.bd/books/inside-finengine" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fas fa-book-open mr-1"></i>View Book Edition</a>
+                            <a href="https://finengine.js.org/" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#4E6AFF] hover:text-white border border-[#4E6AFF] hover:bg-[#4E6AFF] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fas fa-code mr-1"></i>FinEngine Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Publication: ICPS 2026 (SUST) -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#4E6AFF] hover:shadow-xl transition-all duration-300" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                        <meta itemprop="image" content="https://www.gmrafi.com.bd/photos/rsz_rafi_img_01.jpg" />
+                        <meta itemprop="datePublished" content="2026-12-10T00:00:00+06:00" />
+                        <meta itemprop="inLanguage" content="en" />
+                        <meta itemprop="isPartOf" content="2nd International Conference of Physical Sciences (ICPS) 2026, SUST" />
+                        <meta itemprop="publisher" content="Shahjalal University of Science and Technology (SUST)" />
+                        <meta itemprop="genre" content="Conference Paper" />
+                        <meta itemprop="keywords" content="Cyber Incidents, Threat Actors, EuRepoC, Financial Sector, Asia, Statistical Study" />
+                        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <meta itemprop="name" content="Afshara Tasneem Zoa" />
+                            <meta itemprop="sameAs" content="https://orcid.org/0009-0004-9322-8465" />
+                        </div>
+                        <div itemprop="author" itemscope itemtype="https://schema.org/Person">
+                            <meta itemprop="name" content="Md Golam Mubasshir Rafi" />
+                            <meta itemprop="sameAs" content="https://orcid.org/0009-0007-4015-8354" />
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#4E6AFF;color:white;">Conference Poster</span>
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#0F7A4A;color:white;">Cyber Security &amp; Finance</span>
+                            <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full" style="background-color:#6366F1;color:white;">6th Int'l Conference</span>
+                        </div>
+
+                        <h3 class="text-lg font-bold text-gray-900 mb-3 leading-tight hover:text-[#4E6AFF] transition-colors" itemprop="headline">
+                            Documented Cyber Incidents in Asia: A Statistical Study of Threat Actors, Attribution and the Financial Sector
+                        </h3>
+                        <p class="text-sm text-gray-600 mb-3">
+                            <i class="fas fa-users mr-2 text-[#4E6AFF]"></i>
+                            <a href="https://orcid.org/0009-0004-9322-8465"><span class="text-gray-700 hover:text-[#4E6AFF]">Afshara Tasneem Zoa <img src="photos/ORCID-iD_icon_16x16.png" alt="ORCID iD" width="16" height="16" style="display:inline;margin-left:2px;vertical-align:middle;"></span></a>,
+                            <a href="https://orcid.org/0009-0007-4015-8354"><span class="font-semibold text-gray-900 hover:text-[#4E6AFF]">Md Golam Mubasshir Rafi <img src="photos/ORCID-iD_icon_16x16.png" alt="ORCID iD" width="16" height="16" style="display:inline;margin-left:2px;vertical-align:middle;"></span></a>
+                        </p>
+                        <p class="text-sm text-gray-600 mb-2">
+                            <i class="fas fa-university mr-2 text-[#4E6AFF]"></i>2nd International Conference of Physical Sciences (ICPS) 2026, SUST
+                        </p>
+                        <p class="text-sm text-gray-600 mb-2">
+                            <i class="fas fa-database mr-2 text-[#4E6AFF]"></i>Dataset: <span class="font-semibold text-gray-900">EuRepoC v1.3 · 1,937 cleaned cases across 48 Asian countries</span> (with MITRE ATT&amp;CK &amp; CISA KEV)
+                        </p>
+                        <p class="text-sm text-gray-600 mb-4">
+                            <i class="fas fa-calendar mr-2 text-[#4E6AFF]"></i>December 10–12, 2026 · Sylhet, Bangladesh
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-3 border-t border-gray-200">
+                            <a href="https://www.researchgate.net/profile/Md-Golam-Mubasshir-Rafi" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fab fa-researchgate mr-1"></i>View on ResearchGate</a>
+                        </div>
+                    </div>
+
+                    <!-- Publication 1 (RCASBC 2026) -->
                     <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#4E6AFF] hover:shadow-xl transition-all duration-300" itemscope itemtype="https://schema.org/ScholarlyArticle">
                         <meta itemprop="image" content="https://www.gmrafi.com.bd/photos/rsz_rafi_img_01.jpg" />
                         <meta itemprop="datePublished" content="2026-09-13T00:00:00+06:00" />
@@ -1862,6 +2009,7 @@
                             <a href="https://icflew.bracu.ac.bd/e-Proceedings_ICFLEW2025_Final.pdf" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#4E6AFF] hover:text-white border border-[#4E6AFF] hover:bg-[#4E6AFF] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fas fa-file-pdf mr-1"></i>View Proceeding</a>
                             <a href="https://icflew.bracu.ac.bd/schedule.html" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fas fa-external-link-alt mr-1"></i>View Conference Details</a>
                             <a href="https://www.researchgate.net/publication/393061631_Exploring_Mobile_Financial_Services_MFS_Adoption_and_Basic_Financial_Literacy_among_Market_Merchants_in_Sylhet" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a40] px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fab fa-researchgate mr-1"></i>View on ResearchGate</a>
+                            <a href="https://alpha.sust.edu" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-[#0F7A4A] border border-[#0F7A4A] hover:bg-[#0F7A4A] hover:text-white px-4 py-1.5 rounded-md transition-colors duration-200"><i class="fas fa-university mr-1"></i>Featured on SUST Portal</a>
                         </div>
                     </div>
 
@@ -1957,6 +2105,39 @@
                         </div>
                     </div>
                 </div>
+
+                    <!-- Verified Peer Review & Editorial Service -->
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-5 rounded-xl shadow-md border border-gray-200 hover:border-[#4E6AFF] transition-colors flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#4E6AFF]/10 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-check-double text-xl text-[#4E6AFF]"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-2 mb-1">
+                                    <h4 class="text-base font-bold text-gray-900">Verified Peer Reviewer · SAGE Open (JCR Q1)</h4>
+                                </div>
+                                <p class="text-sm text-gray-600 mb-2">Completed international peer review for <em>SAGE Open</em>, verified on ORCID via Web of Science Reviewer Recognition.</p>
+                                <a href="https://orcid.org/0009-0007-4015-8354" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-[#4E6AFF] hover:underline">
+                                    <i class="fab fa-orcid mr-1"></i>Verify on ORCID (0009-0007-4015-8354)
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl shadow-md border border-gray-200 hover:border-[#0F7A4A] transition-colors flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#0F7A4A]/10 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-newspaper text-xl text-[#0F7A4A]"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-2 mb-1">
+                                    <h4 class="text-base font-bold text-gray-900">Editorial Infrastructure · Jalalabad Papers (OJS 3.5)</h4>
+                                </div>
+                                <p class="text-sm text-gray-600 mb-2">Modernized Army IBA Sylhet's institutional journal onto Open Journal Systems (OJS 3.5) with Crossref DOI Prefix <span class="font-semibold text-gray-800">10.68017</span>.</p>
+                                <a href="https://journal.aibasylhet.edu.bd/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-[#0F7A4A] hover:underline">
+                                    <i class="fas fa-external-link-alt mr-1"></i>Visit journal.aibasylhet.edu.bd
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Sub-Section 2: Funded Research Initiatives & Digital Infrastructure -->
@@ -2014,8 +2195,8 @@
                         <a href="https://msei-bd.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors">
                             <i class="fas fa-globe"></i>View Live Portal
                         </a>
-                        <a href="https://msei-bd.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors">
-                            <i class="fas fa-file-lines"></i>Platform & Data
+                        <a href="https://www.prothomalo.com/bangladesh/district/c2ko1azus3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors">
+                            <i class="fas fa-newspaper"></i>Prothom Alo Feature
                         </a>
                     </div>
                 </article>
@@ -2104,35 +2285,85 @@
                         <div class="flex items-center gap-2 mb-1">
                             <h3 class="text-xl font-semibold text-gray-900" itemprop="name">FinEngine</h3>
                         </div>
-                        <p class="text-xs text-gray-500 mb-2 font-medium">Deterministic Finance Primitives for JavaScript &amp; TypeScript</p>
+                        <p class="text-xs text-gray-500 mb-2 font-medium">Open-Source Computational Finance Ecosystem (JS/TS, Python, MCP &amp; WP)</p>
                         <p class="text-sm font-medium text-[#4E6AFF] mb-3">Creator &amp; Lead Maintainer | A CFSBR Initiative</p>
-                        <p class="text-gray-600 mb-4 text-sm" itemprop="description">Bank-grade deterministic loan amortization, repayment schedules, and BDT-localized currency primitives (Lakh / Crore). Eliminates IEEE-754 float drift with zero server dependencies, permanent CERN Zenodo archiving, and Crossref DOI verification.</p>
+                        <p class="text-gray-600 mb-4 text-sm" itemprop="description">Bank-grade deterministic financial math with native Taka Lakh &amp; Crore precision across TypeScript/JS packages, a Python library, an AI MCP server, browser simulation lab, WordPress plugin (with Afshara Tasneem Zoa), and the companion book <em>Inside FinEngine</em> (ISBN: 978-984-2273-00-1).</p>
                         
                         <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">TypeScript / JS</span>
-                            <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">Zero Rounding Drift</span>
+                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">TypeScript / JS &amp; Python</span>
+                            <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">MCP &amp; WP Plugin</span>
                             <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">BDT / South Asian</span>
-                            <span class="bg-[#6366F1]/10 text-[#6366F1] px-2.5 py-1 rounded-full text-xs font-medium">Crossref DOI: 10.67226</span>
+                            <span class="bg-[#6366F1]/10 text-[#6366F1] px-2.5 py-1 rounded-full text-xs font-medium">ISBN: 978-984-2273-00-1</span>
                             <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">Zenodo: 10.5281</span>
-                            <span class="bg-gray-100 text-gray-800 px-2.5 py-1 rounded-full text-xs font-medium">npm: @finengine</span>
                         </div>
                     </div>
 
                     <div class="flex flex-wrap gap-2 pt-2 border-t border-gray-100">
                         <a href="https://finengine.js.org/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200" itemprop="url">
-                            <i class="fas fa-external-link-alt"></i>Platform (finengine.js.org)
+                            <i class="fas fa-external-link-alt"></i>finengine.js.org
                         </a>
-                        <a href="https://finengine.js.org/simulation/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                        <a href="https://www.algorismpress.com.bd/books/inside-finengine" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                            <i class="fas fa-book-open"></i>Inside FinEngine Book
+                        </a>
+                        <a href="https://finengine.js.org/simulation/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors duration-200">
                             <i class="fas fa-flask"></i>Simulation Lab
-                        </a>
-                        <a href="https://finengine.js.org/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors duration-200">
-                            <i class="fas fa-book"></i>Docs &amp; APIs
                         </a>
                         <a href="https://github.com/gmrafi/FinEngine" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-gray-700 border border-gray-300 hover:bg-gray-100 rounded-md transition-colors duration-200">
                             <i class="fab fa-github"></i>GitHub
                         </a>
-                        <a href="https://www.npmjs.com/org/finengine" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-red-600 border border-red-200 hover:bg-red-50 rounded-md transition-colors duration-200">
-                            <i class="fab fa-npm"></i>npm
+                    </div>
+                </div>
+
+                <!-- Project: Algorism Press -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-2 border-[#0F7A4A] card-hover flex flex-col justify-between" itemscope itemtype="https://schema.org/Organization">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-xl bg-white border border-gray-200 p-1.5 flex items-center justify-center shadow-xs overflow-hidden">
+                                <img src="photos/Institutional-logo/algorism-press-logo.svg" alt="Algorism Press Logo" class="max-w-full max-h-full object-contain">
+                            </div>
+                            <span class="inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white">Live · Crossref</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-1" itemprop="name">Algorism Press</h3>
+                        <p class="text-xs text-gray-500 mb-2 font-medium">Code to Print, Research to Global Books</p>
+                        <p class="text-sm font-medium text-[#0F7A4A] mb-3">Founder &amp; Publisher | Independent Scholarly Press</p>
+                        <p class="text-gray-600 mb-4 text-sm">Independent commercial scholarly publishing venture from Bangladesh operating as a Crossref Member Organization (DOI Prefix 10.83884), launching with <em>Inside FinEngine</em> (ISBN) and the <em>SelenSync</em> monograph.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">Crossref DOI: 10.83884</span>
+                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">ISBN Publishing</span>
+                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">Open Access &amp; Print</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-gray-100">
+                        <a href="https://algorismpress.com.bd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                            <i class="fas fa-external-link-alt"></i>Visit Press
+                        </a>
+                        <a href="https://www.algorismpress.com.bd/books/inside-finengine" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors duration-200">
+                            <i class="fas fa-book"></i>Inside FinEngine
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project: ICBLL 2026 Official Bilingual Website -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-2 border-[#4E6AFF] card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-xl bg-white border border-gray-200 p-1 flex items-center justify-center shadow-xs">
+                                <img src="photos/Institutional-logo/sust.png" alt="SUST Logo" class="max-w-full max-h-full object-contain">
+                            </div>
+                            <span class="inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full bg-[#4E6AFF] text-white">SUST · Live</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">ICBLL 2026 Official Bilingual Website</h3>
+                        <p class="text-sm font-medium text-[#4E6AFF] mb-2">Lead Web Architect · Dept. of Bangla, SUST</p>
+                        <p class="text-gray-600 mb-4 text-sm">Official bilingual portal for the 1st International Conference on Bangla Language &amp; Literature (ICBLL 2026) at SUST, hosting 126 papers across 13 parallel sessions from 3 countries and a 156-page proceedings archive.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">Bilingual (EN/BN)</span>
+                            <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">126 Papers · 13 Sessions</span>
+                            <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-2.5 py-1 rounded-full text-xs font-medium">Proceedings Archive</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-gray-100">
+                        <a href="https://icbll.sust.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                            <i class="fas fa-external-link-alt"></i>Visit icbll.sust.edu
                         </a>
                     </div>
                 </div>
@@ -2150,7 +2381,7 @@
                     <div class="flex flex-wrap gap-2 mb-4">
                         <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">Diamond Open Access</span>
                         <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Crossref DOI: 10.67226</span>
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">PubPub & Knowledge Futures</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">PubPub &amp; Knowledge Futures</span>
                         <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">CC BY-NC 4.0</span>
                     </div>
                     <div class="flex flex-wrap gap-2">
@@ -2172,23 +2403,23 @@
                         <img src="photos/Institutional-logo/cfsbr.jpg" alt="CFSBR Logo" class="w-full h-full object-contain rounded-full">
                     </div>
                     <div class="flex items-center gap-2 mb-2">
-                        <h3 class="text-xl font-semibold text-gray-900">Centre for Fintech & Strategic Business Research (CFSBR)</h3>
+                        <h3 class="text-xl font-semibold text-gray-900">Centre for Fintech &amp; Strategic Business Research (CFSBR)</h3>
                         <span class="inline-block px-2 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white">Active</span>
                     </div>
                     <p class="text-xs text-gray-500 mb-2 font-medium">Empowering Financial Horizons through Strategic Intelligence</p>
-                    <p class="text-gray-600 mb-4">Co-founded by Md Golam Mubasshir Rafi & Afshara Tasneem Zoa. Hybrid think-tank and innovation lab bridging economics, computational engineering, business strategy, and policy. Operates under Crossref DOI prefix 10.67226, C2PA standards, and Linux Foundation JDF.</p>
+                    <p class="text-gray-600 mb-4">Co-founded by Md Golam Mubasshir Rafi &amp; Afshara Tasneem Zoa. Crossref Member Organization (DOI prefix 10.67226) with global partnerships across GitHub, DataCamp, C2PA, and the 3ZERO Club.</p>
                     <div class="flex flex-wrap gap-2 mb-4">
                         <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Think-Tank Core</span>
                         <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">DOI: 10.67226</span>
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">C2PA Standard</span>
-                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">Action Lab</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">GitHub &amp; DataCamp</span>
+                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">C2PA &amp; 3ZERO Club</span>
                     </div>
                     <div class="flex flex-wrap gap-2">
-                        <a href="https://web.cfsbr.com/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
-                            <i class="fas fa-external-link-alt"></i>Visit web.cfsbr.com
+                        <a href="https://cfsbr.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                            <i class="fas fa-external-link-alt"></i>Visit cfsbr.com
                         </a>
                         <a href="https://open.cfsbr.com/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors duration-200">
-                            <i class="fas fa-archive"></i>Open Repository (open.cfsbr.com)
+                            <i class="fas fa-archive"></i>Open Repository
                         </a>
                     </div>
                 </div>
@@ -2254,16 +2485,18 @@
                         <h3 class="text-xl font-semibold text-gray-900">The Bangladesh MFS Inclusion Radar</h3>
                         <span class="inline-block px-2 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white">Live</span>
                     </div>
-                    <p class="text-gray-600 mb-4">Strategic data terminal for MFS ecosystem analysis and inclusion trends in Bangladesh. Powered by CFSBR Intelligence, this platform monitors digital payment trends, gender participation, and provider market shares with comprehensive analytics.</p>
+                    <p class="text-gray-600 mb-4">Strategic data terminal for MFS ecosystem analysis and inclusion trends in Bangladesh. Powered by CFSBR Intelligence and permanently archived on Zenodo (DOI: 10.5281/zenodo.18410566).</p>
                     <div class="flex flex-wrap gap-2 mb-4">
                         <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">FinTech</span>
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Data Analytics</span>
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Research</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Zenodo: 18410566</span>
                         <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">CFSBR Intelligence</span>
                     </div>
                     <div class="flex flex-wrap gap-2">
                         <a href="https://bdmfs-radar.vercel.app/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
                             <i class="fas fa-external-link-alt"></i>Visit Platform
+                        </a>
+                        <a href="https://doi.org/10.5281/zenodo.18410566" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                            <i class="fas fa-archive"></i>Zenodo DOI
                         </a>
                         <a href="https://github.com/gmrafi/bd-mfs-radar" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-[#4E6AFF] border border-[#4E6AFF] hover:bg-[#4E6AFF] hover:text-white rounded-md transition-colors duration-200">
                             <i class="fab fa-github"></i>GitHub
@@ -2271,23 +2504,48 @@
                     </div>
                 </div>
 
-                <!-- Project 3.7: AIBA Sylhet National Half Marathon 2025 -->
-                <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200 card-hover">
-                    <div class="w-14 h-14 bg-[#4E6AFF]/10 rounded-lg flex items-center justify-center mb-4">
-                        <i class="fas fa-running text-3xl text-[#4E6AFF]"></i>
+                <!-- Project 3.7: AIBA Sylhet National Half Marathon & TixEdge RaceTech -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-2 border-[#0F7A4A] card-hover">
+                    <div class="w-14 h-14 bg-[#0F7A4A]/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-running text-3xl text-[#0F7A4A]"></i>
                     </div>
                     <div class="flex items-center gap-2 mb-2">
-                        <h3 class="text-xl font-semibold text-gray-900">AIBA Sylhet National Half Marathon 2025</h3>
+                        <h3 class="text-xl font-semibold text-gray-900">AIBA National Half Marathon &amp; TixEdge RaceTech</h3>
+                        <span class="inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white whitespace-nowrap flex-shrink-0">2025 &amp; 2026</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Official race website and TixEdge RaceTech verification infrastructure for Army IBA Hiking &amp; Trekking Club (2025 &amp; 2026), handling 800+ runner entries, 6-laptop multi-booth verification, and 5,800+ public bib searches.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">TixEdge RaceTech</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">800+ Runners · 5,800+ Searches</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">6-Booth Verification</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://half-marathon.aibasylhet.edu.bd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                            <i class="fas fa-external-link-alt"></i>AIBA Marathon
+                        </a>
+                        <a href="https://marathon.gmrafi.com.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                            <i class="fas fa-flag-checkered"></i>RaceTech Portal
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project: Jalalabad Papers (OJS 3.5) -->
+                <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200 card-hover">
+                    <div class="w-14 h-14 rounded-xl bg-white border border-gray-200 p-1 flex items-center justify-center mb-4 shadow-xs">
+                        <img src="photos/Institutional-logo/armyiba.png" alt="Army IBA Logo" class="max-w-full max-h-full object-contain">
+                    </div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="text-xl font-semibold text-gray-900">Jalalabad Papers (OJS 3.5)</h3>
                         <span class="inline-block px-2 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white">Live</span>
                     </div>
-                    <p class="text-gray-600 mb-4">Official website for national half marathon organized by Army IBA Hiking and Trekking Club, Sylhet. Features online registration, event schedules, sponsor showcases, and participant resources.</p>
+                    <p class="text-gray-600 mb-4">Modernized Army IBA Sylhet's institutional academic journal onto Open Journal Systems (OJS 3.5) and established official Crossref DOI registration (Prefix 10.68017).</p>
                     <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">WordPress</span>
-                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">Event Management</span>
-                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Payment Gateway</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">OJS 3.5</span>
+                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">Crossref DOI: 10.68017</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Academic Publishing</span>
                     </div>
-                    <a href="https://justicehalfmarathon.com/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
-                        <i class="fas fa-external-link-alt"></i>Visit Website
+                    <a href="https://journal.aibasylhet.edu.bd/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                        <i class="fas fa-external-link-alt"></i>Visit Journal
                     </a>
                 </div>
 
@@ -2364,10 +2622,48 @@
                         <i class="fas fa-plus-circle text-4xl text-[#4E6AFF]"></i>
                     </div>
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">View More Projects</h3>
-                    <p class="text-gray-600 text-center mb-4">Discover 4 more exciting projects</p>
-                    <button class="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                    <p class="text-gray-600 text-center mb-4">Discover 6 more exciting projects</p>
+                    <button type="button" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
                         <i class="fas fa-arrow-down"></i>Load More
                     </button>
+                </div>
+
+                <!-- Project: SelenSync (NASA Space Apps 2026) -->
+                <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200 card-hover hidden-project">
+                    <div class="w-14 h-14 bg-[#4E6AFF]/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-moon text-3xl text-[#4E6AFF]"></i>
+                    </div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="text-xl font-semibold text-gray-900">SelenSync (NASA Space Apps 2026)</h3>
+                        <span class="inline-block px-2 py-0.5 text-xs font-semibold rounded-full bg-[#4E6AFF] text-white">Live</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Lunar South Pole mission intelligence platform built for NASA Space Apps Challenge 2026 and documented in Algorism Press's inaugural monograph.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Lunar Mission</span>
+                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">NASA Space Apps 2026</span>
+                    </div>
+                    <a href="https://selensync.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#4E6AFF] hover:bg-[#3b4ba8] rounded-md transition-colors duration-200">
+                        <i class="fas fa-external-link-alt"></i>Visit SelenSync
+                    </a>
+                </div>
+
+                <!-- Project: GreenClaims Nationwide Survey -->
+                <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200 card-hover hidden-project">
+                    <div class="w-14 h-14 bg-[#0F7A4A]/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-leaf text-3xl text-[#0F7A4A]"></i>
+                    </div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <h3 class="text-xl font-semibold text-gray-900">GreenClaims Nationwide Survey</h3>
+                        <span class="inline-block px-2 py-0.5 text-xs font-semibold rounded-full bg-[#0F7A4A] text-white">64 Districts</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Bilingual consumer trust &amp; sustainability survey spanning all 64 districts of Bangladesh, growing out of our DU Scriptoria Silver Award research proposal.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-3 py-1 rounded-full text-xs font-medium">Bilingual Survey</span>
+                        <span class="bg-[#4E6AFF]/10 text-[#4E6AFF] px-3 py-1 rounded-full text-xs font-medium">Consumer Trust</span>
+                    </div>
+                    <a href="https://greenclaims.gmrafi.com.bd/survey" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-[#0F7A4A] hover:bg-[#0d6a3e] rounded-md transition-colors duration-200">
+                        <i class="fas fa-external-link-alt"></i>View Survey Portal
+                    </a>
                 </div>
 
                 <!-- Project 7 -->
@@ -2742,6 +3038,40 @@
 
             <div class="max-w-5xl mx-auto space-y-6">
 
+                <!-- Experience 0: Algorism Press -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border-2 border-gray-100 hover:border-[#0F7A4A] transition-all duration-300">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4 pb-4 border-b border-gray-100">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-xl bg-white border border-gray-200 p-1.5 flex items-center justify-center flex-shrink-0 shadow-xs">
+                                <img src="photos/Institutional-logo/algorism-press-logo.svg" alt="Algorism Press Logo" class="max-w-full max-h-full object-contain">
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Algorism Press</h3>
+                                <p class="text-base font-semibold text-[#0F7A4A] flex items-center gap-2 mt-0.5">
+                                    <i class="fas fa-book-open text-sm"></i>
+                                    <span>Founder &amp; Publisher (Crossref Prefix: 10.83884)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="inline-flex items-center gap-1.5 text-xs text-white bg-[#0F7A4A] px-3 py-1.5 rounded-full font-semibold">
+                                <i class="fas fa-calendar-alt"></i>
+                                December 2026 – Present
+                            </span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm sm:text-base text-gray-700">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fas fa-check-circle text-[#0F7A4A] mt-1 flex-shrink-0 text-xs"></i>
+                            <span>Founded an independent commercial scholarly publishing venture from Bangladesh (<a href="https://algorismpress.com.bd" target="_blank" rel="noopener noreferrer" class="text-[#0F7A4A] hover:underline font-medium">algorismpress.com.bd</a>) with Crossref Member status (DOI prefix 10.83884).</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fas fa-check-circle text-[#0F7A4A] mt-1 flex-shrink-0 text-xs"></i>
+                            <span>Published the flagship open-access &amp; print book <em>Inside FinEngine: A Computational Finance Notebook</em> (ISBN: 978-984-2273-00-1) alongside the inaugural monograph <em>SelenSync</em>.</span>
+                        </li>
+                    </ul>
+                </div>
+
                 <!-- Experience 1: Army IBA -->
                 <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border-2 border-gray-100 hover:border-[#4E6AFF] transition-all duration-300">
                     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4 pb-4 border-b border-gray-100">
@@ -2753,7 +3083,7 @@
                                 <h3 class="text-xl font-bold text-gray-900">Army Institute of Business Administration (Army IBA), Sylhet</h3>
                                 <p class="text-base font-semibold text-[#4E6AFF] flex items-center gap-2 mt-0.5">
                                     <i class="fas fa-microscope text-sm"></i>
-                                    <span>Institutional Research Assistant</span>
+                                    <span>Institutional Research Assistant (1st RA in 12 Years)</span>
                                 </p>
                             </div>
                         </div>
@@ -2767,15 +3097,15 @@
                     <ul class="space-y-2.5 text-sm sm:text-base text-gray-700">
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#4E6AFF] mt-1 flex-shrink-0 text-xs"></i>
-                            <span>Serve as the Institutional Research Assistant for the institute, facilitating academic research initiatives, institutional analytics, and faculty-led empirical studies across departments.</span>
+                            <span>Appointed as the first Institutional Research Assistant in the 12-year history of Army Institute of Business Administration (Army IBA), Sylhet.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#4E6AFF] mt-1 flex-shrink-0 text-xs"></i>
-                            <span>Work directly with the Center for Research and Development (CRD) to develop research data pipelines, manage working papers, and optimize digital research infrastructure.</span>
+                            <span>Modernized the institutional journal <a href="https://journal.aibasylhet.edu.bd/" target="_blank" rel="noopener noreferrer" class="text-[#4E6AFF] hover:underline font-medium">Jalalabad Papers</a> onto Open Journal Systems (OJS 3.5) with official Crossref DOI registration (Prefix 10.68017).</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#4E6AFF] mt-1 flex-shrink-0 text-xs"></i>
-                            <span>Coordinate empirical survey frameworks, streamline econometric datasets, and assist in administrative and technical documentation for institutional publications.</span>
+                            <span>Launched the inaugural <strong>Student Working Paper Series (Volume 1, Issue 1)</strong> and coordinated research infrastructure &amp; campus partnerships.</span>
                         </li>
                     </ul>
                 </div>
@@ -2856,7 +3186,7 @@
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#4E6AFF] mt-1 flex-shrink-0 text-xs"></i>
-                            <span>Managed digital onboarding for 20 field staff and maintained a digital accounting database for expenditures following PPR guidelines.</span>
+                            <span>Managed digital onboarding for 20 field staff, maintained PPR-compliant expenditure records, and saw the project featured in <strong>Prothom Alo</strong> (<a href="https://www.prothomalo.com/bangladesh/district/c2ko1azus3" target="_blank" rel="noopener noreferrer" class="text-[#4E6AFF] hover:underline font-medium">Read Coverage</a>).</span>
                         </li>
                     </ul>
                 </div>
@@ -2942,6 +3272,21 @@
             <div class="max-w-7xl mx-auto">
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
+                    <!-- Algorism Press -->
+                    <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-2xl border-2 border-gray-100 hover:border-[#0F7A4A] transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col items-center text-center h-full">
+                            <div class="w-36 h-36 mb-4 flex items-center justify-center bg-white rounded-xl p-4 border border-gray-100">
+                                <img src="photos/Institutional-logo/algorism-press-logo.svg" alt="Algorism Press Logo" class="max-w-full max-h-full object-contain hover:scale-105 transition-transform duration-300">
+                            </div>
+                            <h3 class="text-base font-bold text-gray-900 mb-2 leading-snug min-h-[3rem] flex items-center">Algorism Press</h3>
+                            <div class="flex items-center justify-center gap-1.5 text-xs text-white bg-[#0F7A4A] px-3 py-1.5 rounded-full font-semibold mb-3 shadow-sm">
+                                <i class="fas fa-book-open"></i>
+                                <span>Founder &amp; Publisher</span>
+                            </div>
+                            <p class="text-sm text-gray-600 leading-relaxed flex-grow">Independent scholarly &amp; technical press operating under Crossref DOI prefix 10.83884, publishing <strong>Inside FinEngine</strong> (ISBN) and monographs.</p>
+                        </div>
+                    </div>
+
                     <!-- Centre for Fintech & Strategic Business Research (CFSBR) -->
                     <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-2xl border-2 border-gray-100 hover:border-[#4E6AFF] transition-all duration-300 transform hover:-translate-y-1">
                         <div class="flex flex-col items-center text-center h-full">
@@ -3010,12 +3355,12 @@
                                 <img src="photos/Institutional-logo/sust.png" alt="Shahjalal University of Science and Technology (SUST) Logo" class="w-full h-full object-contain object-center transition-transform duration-300" style="transform: scale(1.12);">
                             </div>
                             <h3 class="text-base font-bold text-gray-900 mb-2 leading-snug min-h-[3rem] flex items-center">Shahjalal University of Science and Technology</h3>
-                            <p class="text-xs text-gray-500 mb-2">Department of Economics &amp; SUST Research Centre</p>
+                            <p class="text-xs text-gray-500 mb-2">Dept. of Economics · Dept. of Bangla · SUST Research Centre</p>
                             <div class="flex items-center justify-center gap-1.5 text-xs text-white bg-[#4E6AFF] px-3 py-1.5 rounded-full font-semibold mb-3 shadow-sm">
                                 <i class="fas fa-university"></i>
-                                <span>Research Assistant (Grant Support)</span>
+                                <span>RA &amp; ICBLL 2026 Web Lead</span>
                             </div>
-                            <p class="text-sm text-gray-600 leading-relaxed flex-grow">Supporting Department of Economics grant projects through econometric web portal maintenance, financial dataset management, and Bayesian MCMC analysis support.</p>
+                            <p class="text-sm text-gray-600 leading-relaxed flex-grow">Supporting Dept. of Economics grants (MSEI &amp; Bayesian MCMC), building the official bilingual <strong>ICBLL 2026</strong> website, and presenting at <strong>ICPS 2026</strong>.</p>
                         </div>
                     </div>
 
@@ -3092,14 +3437,14 @@
             
             <!-- Main Education -->
             <div class="max-w-4xl mx-auto mb-10">
-                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-8 rounded-2xl shadow-lg border-2 border-[#4E6AFF]">
-                    <div class="flex items-start gap-6">
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 sm:p-8 rounded-2xl shadow-lg border-2 border-[#4E6AFF]">
+                    <div class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6">
                         <!-- AIBA Logo -->
                         <div class="flex-shrink-0 w-20 h-20 sm:w-24 sm:h-24">
                             <img src="photos/Institutional-logo/armyiba.png" alt="Army IBA Logo" class="w-full h-full object-contain rounded-lg bg-white p-2 shadow-md border border-gray-200">
                         </div>
                         
-                        <div class="flex-1">
+                        <div class="flex-1 min-w-0">
                             <h3 class="text-2xl font-bold text-gray-900 mb-3">Bachelor of Business Administration (BBA) - Major in Finance</h3>
                             <p class="text-xl text-gray-800 mb-3 font-semibold">Army Institute of Business Administration (AIBA), Sylhet</p>
                             <p class="text-base text-gray-700 mb-3">
@@ -3268,13 +3613,31 @@
                     <div class="flex items-start gap-4">
                         <div class="text-2xl text-[#4E6AFF]"><i class="fas fa-book"></i></div>
                         <div class="flex-1">
-                            <h3 class="text-lg font-bold text-gray-900 mb-2">Published Researcher</h3>
-                            <p class="text-sm text-gray-700 mb-3">Published 5 academic works as an undergraduate researcher, including newly indexed international conference papers and Atlantis Press (Springer Nature) with a live DOI.</p>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Published Author &amp; Peer Reviewer</h3>
+                            <p class="text-sm text-gray-700 mb-3">Co-authored <em>Inside FinEngine</em> (ISBN: 978-984-2273-00-1), published in Atlantis Press (Springer Nature) with live DOI, and verified peer reviewer at <em>SAGE Open</em> (JCR Q1).</p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="badge badge-completed">5 Publications</span>
+                                <span class="badge badge-completed">ISBN Book &amp; Springer DOI</span>
+                                <span class="badge badge-completed">SAGE Open Q1 Reviewer</span>
                                 <span class="badge badge-completed">ORCID Verified</span>
-                                <span class="badge badge-completed">Google Scholar</span>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prothom Alo National Press Feature -->
+                <div class="bg-white p-6 rounded-2xl shadow-xl border-2 border-[#0F7A4A] hover:border-[#4E6AFF] hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="flex items-start gap-4">
+                        <div class="text-3xl text-[#0F7A4A]"><i class="fas fa-newspaper"></i></div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Featured in Prothom Alo (Dec 2026)</h3>
+                            <p class="text-sm text-gray-700 mb-3">SUST &amp; NAPD Minimum Survival Expenditure Index (MSEI) research project featured in <strong>Prothom Alo</strong> and national newspapers on December 21, 2026.</p>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="badge badge-completed">National Press</span>
+                                <span class="badge badge-progress">MSEI Bangladesh</span>
+                            </div>
+                            <a href="https://www.prothomalo.com/bangladesh/district/c2ko1azus3" target="_blank" rel="noopener noreferrer" class="text-sm text-[#0F7A4A] hover:underline font-semibold inline-flex items-center gap-1">
+                                <i class="fas fa-external-link-alt text-xs"></i>Read on Prothom Alo
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -3309,10 +3672,10 @@
                         <div class="text-2xl text-[#4E6AFF]"><i class="fas fa-chalkboard-teacher"></i></div>
                         <div class="flex-1">
                             <h3 class="text-lg font-bold text-gray-900 mb-2">International Conference Presenter</h3>
-                            <p class="text-sm text-gray-700 mb-3">Presented research at 3 international conferences: ICCBM 2025 (BRAC University), ICFLEW 2025 (BRAC University), and ICCTASS 2025 (AIUB).</p>
+                            <p class="text-sm text-gray-700 mb-3">Presented &amp; co-authored across 6 international conferences: ICPS 2026 (SUST), RCASBC 2026 (CU), ICSD 2026 (UIU), ICCBM 2025 (BRACU), ICCTASS 2025 (AIUB), and ICFLEW 2025 (BRACU).</p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="badge badge-completed">3 Conferences</span>
-                                <span class="badge badge-completed">Peer-Reviewed</span>
+                                <span class="badge badge-completed">6 Conferences</span>
+                                <span class="badge badge-completed">Sole &amp; Co-Author</span>
                             </div>
                         </div>
                     </div>
@@ -3353,26 +3716,27 @@
                     <div class="flex items-start gap-4">
                         <div class="text-2xl text-[#4E6AFF]"><i class="fab fa-wordpress"></i></div>
                         <div class="flex-1">
-                            <h3 class="text-lg font-bold text-gray-900 mb-2">WordPress Community Volunteer</h3>
-                            <p class="text-sm text-gray-700 mb-3">Contributed 200+ approved translations to the WordPress Polyglots and Training teams; active volunteer and community participant at WordCamp Dhaka 2025.</p>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">WordPress &amp; AWS Community</h3>
+                            <p class="text-sm text-gray-700 mb-3">Crossed 200+ approved Bangla translations on WordPress Polyglots, volunteered at WordCamp Sylhet 2026 &amp; Dhaka 2025, and entered 2nd year as AWS Community Builder.</p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="badge badge-completed">200+ Translations</span>
-                                <span class="badge badge-completed">WordCamp Dhaka 2025</span>
+                                <span class="badge badge-completed">WordCamp Sylhet 2026</span>
+                                <span class="badge badge-progress">AWS Builder</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- SSDRF Position -->
+                <!-- Infinity AI BuildFest & Cybersecurity Speaker -->
                 <div class="bg-white p-6 rounded-2xl shadow-lg border-2 border-gray-100 hover:border-[#0F7A4A] hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
                     <div class="flex items-start gap-4">
-                        <div class="text-2xl text-[#0F7A4A]"><i class="fas fa-briefcase"></i></div>
+                        <div class="text-2xl text-[#0F7A4A]"><i class="fas fa-shield-alt"></i></div>
                         <div class="flex-1">
-                            <h3 class="text-lg font-bold text-gray-900 mb-2">Web Developer & Tech Associate</h3>
-                            <p class="text-sm text-gray-700 mb-3">Working at Sylhet Sustainable Development Research Firm managing organizational websites (ssdrf.com, academy.ssdrf.com), digital platforms, and research initiatives.</p>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">AI BuildFest &amp; Army Cyber Awareness</h3>
+                            <p class="text-sm text-gray-700 mb-3">Qualified for Infinity AI BuildFest 2026 physical finals at BRACU and delivered the Bangladesh Army Cybersecurity Awareness Month talk at Army IBA Sylhet (Oct 2026).</p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="badge badge-progress">Current Position</span>
-                                <span class="badge badge-completed">WordPress & Full Stack</span>
+                                <span class="badge badge-completed">BRACU Finals 2026</span>
+                                <span class="badge badge-progress">Cyber Awareness Speaker</span>
                             </div>
                         </div>
                     </div>
@@ -3814,7 +4178,7 @@
                     <p class="text-gray-500 text-sm">
                         v1.0 Initialized by <strong>Md Golam Mubasshir Rafi</strong>
                     </p>
-                    <p class="text-gray-500 text-sm">Website updated on June 01, 2026</p>
+                    <p class="text-gray-500 text-sm">Website updated on December 2026</p>
                     <p class="text-gray-500 text-sm">
                         <a href="copyright.html" class="hover:text-gray-300 underline">Copyright</a> | 
                         <a href="privacy-policy.html" class="hover:text-gray-300 underline">Privacy Policy</a>
@@ -4483,6 +4847,41 @@
                     }
                 });
             }
+
+            // Key Achievements Year Slider (2026 & 2025)
+            const achTrack = document.getElementById('achievements-slider-track');
+            const achHeading = document.getElementById('achievements-slider-heading');
+            const achBtn2026 = document.getElementById('ach-btn-2026');
+            const achBtn2025 = document.getElementById('ach-btn-2025');
+            const achPrev = document.getElementById('ach-prev');
+            const achNext = document.getElementById('ach-next');
+            let achIndex = 0;
+
+            function setAchievementSlide(idx) {
+                achIndex = (idx + 2) % 2;
+                if (achTrack) {
+                    achTrack.style.transform = `translateX(-${achIndex * 100}%)`;
+                }
+                if (achHeading) {
+                    achHeading.textContent = achIndex === 0 ? '2026 Key Achievements' : '2025 Key Achievements';
+                }
+                if (achBtn2026 && achBtn2025) {
+                    const is2026 = achIndex === 0;
+                    achBtn2026.className = is2026
+                        ? 'px-3 py-1 rounded-full text-xs font-semibold bg-[#4E6AFF] text-white transition-colors'
+                        : 'px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors';
+                    achBtn2025.className = !is2026
+                        ? 'px-3 py-1 rounded-full text-xs font-semibold bg-[#4E6AFF] text-white transition-colors'
+                        : 'px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors';
+                    achBtn2026.setAttribute('aria-pressed', is2026 ? 'true' : 'false');
+                    achBtn2025.setAttribute('aria-pressed', !is2026 ? 'true' : 'false');
+                }
+            }
+
+            if (achBtn2026) achBtn2026.addEventListener('click', () => setAchievementSlide(0));
+            if (achBtn2025) achBtn2025.addEventListener('click', () => setAchievementSlide(1));
+            if (achPrev) achPrev.addEventListener('click', () => setAchievementSlide(achIndex - 1));
+            if (achNext) achNext.addEventListener('click', () => setAchievementSlide(achIndex + 1));
         });
 
         // Function to hide the construction banner

@@ -1,0 +1,14 @@
+.aistudio/
+.playwright-cli/
+node_modules/
+public/
+server.js
+package.json
+bun.lock
+metadata.json
+README.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+LICENSE.md
+LICENSE_TEMPLATE.md
+SECURITY.md

@@ -1219,7 +1219,7 @@
 
                     <!-- Bio -->
                     <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-2xl">
-                        <strong>Undergraduate Finance student</strong> at Army Institute of Business Administration (Affiliated with Bangladesh University of Professionals) operating at the intersection of <strong>FinTech research</strong>, <strong>academic data systems</strong>, and <strong>scholarly publishing</strong>. Serving as the <strong>Institutional Research Assistant</strong> at Army IBA Sylhet, <strong>Founding Member</strong> at CFSBR, and <strong>Founder</strong> of <strong>Algorism Press</strong>.
+                        <strong>Undergraduate Finance student</strong> at Army Institute of Business Administration (Affiliated with Bangladesh University of Professionals) operating at the intersection of <strong>FinTech research</strong>, <strong>academic data systems</strong>, and <strong>scholarly publishing</strong>. Serving as the <strong>Institutional Research Assistant</strong> at Army IBA Sylhet, <strong>Founding Member</strong> at CFSBR, and <strong>Proprietor &amp; Publisher</strong> of <strong>Algorism Press</strong>.
                     </p>
 
                     <!-- Primary Affiliations (Stacked Vertically with tight gap) -->
@@ -1248,7 +1248,7 @@
                             </div>
                             <div class="min-w-0">
                                 <div class="font-bold text-gray-900 text-base leading-snug group-hover:text-[#0F7A4A] transition-colors">Algorism Press</div>
-                                <div class="text-xs sm:text-sm text-gray-600">Founder &amp; Publisher • Crossref Member (DOI Prefix: 10.83884) • Bangladesh</div>
+                                <div class="text-xs sm:text-sm text-gray-600">Proprietor &amp; Publisher • Crossref Member (DOI Prefix: 10.83884) • Bangladesh</div>
                             </div>
                         </a>
                     </div>
@@ -1279,14 +1279,43 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Profile Image & Achievements (1/2 width on md, 1/3 on lg) -->
+                <!-- Right Column: Interactive Multi-Portrait Frame & Highlights (1/2 width on md, 1/3 on lg) -->
                 <div class="md:col-span-1 space-y-6 md:space-y-3 flex flex-col justify-center pt-8 md:pt-4">
-                    <!-- Profile Image -->
-                    <div class="relative mb-8 md:mb-3">
-                        <div class="w-48 md:w-56 lg:w-64 h-48 md:h-56 lg:h-64 mx-auto relative">
-                            <img src="photos/rsz_rafi_img_01.jpg" alt="Md Golam Mubasshir Rafi portrait" itemprop="image"
-                                 class="w-full h-full rounded-2xl object-cover profile-glow border-4 border-[#4E6AFF] shadow-2xl"
+                    <!-- Multi-Portrait Profile Switcher -->
+                    <div class="relative mb-6 md:mb-3" id="hero-portrait-switcher">
+                        <div class="w-52 md:w-56 lg:w-64 h-52 md:h-56 lg:h-64 mx-auto relative group rounded-2xl overflow-hidden profile-glow border-4 border-[#4E6AFF] shadow-2xl bg-gray-100">
+                            <img id="hero-portrait-main" src="photos/rsz_rafi_img_01.jpg" alt="Md Golam Mubasshir Rafi portrait" itemprop="image"
+                                 class="w-full h-full object-cover transition-opacity duration-300"
                                  loading="eager" decoding="async">
+                            <button type="button" id="hero-portrait-prev" aria-label="Previous profile photo"
+                                    class="absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-black/40 hover:bg-black/65 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                <i class="fas fa-chevron-left text-xs"></i>
+                            </button>
+                            <button type="button" id="hero-portrait-next" aria-label="Next profile photo"
+                                    class="absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-black/40 hover:bg-black/65 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                <i class="fas fa-chevron-right text-xs"></i>
+                            </button>
+                        </div>
+                        <!-- Clickable Micro-Thumbnail Strip -->
+                        <div class="flex items-center justify-center gap-1.5 mt-3" id="hero-portrait-thumbs" role="group" aria-label="Select profile photo">
+                            <button type="button" data-portrait-index="0" aria-label="Portrait 1: Army IBA Blazer" aria-pressed="true" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-[#4E6AFF] ring-2 ring-[#4E6AFF]/30 transition-all">
+                                <img src="photos/rsz_rafi_img_01.jpg" alt="Army IBA Blazer thumbnail" class="w-full h-full object-cover">
+                            </button>
+                            <button type="button" data-portrait-index="1" aria-label="Portrait 2: Campus Research Mode" aria-pressed="false" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all">
+                                <img src="photos/portraits/portrait-campus-2026.jpg" alt="Campus Research Mode thumbnail" class="w-full h-full object-cover">
+                            </button>
+                            <button type="button" data-portrait-index="2" aria-label="Portrait 3: Formal Portrait 2026" aria-pressed="false" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all">
+                                <img src="photos/portraits/portrait-formal-2026.jpg" alt="Formal Portrait 2026 thumbnail" class="w-full h-full object-cover">
+                            </button>
+                            <button type="button" data-portrait-index="3" aria-label="Portrait 4: ICPS 2026 SUST" aria-pressed="false" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all">
+                                <img src="photos/portraits/portrait-icps-2026.jpg" alt="ICPS 2026 SUST thumbnail" class="w-full h-full object-cover">
+                            </button>
+                            <button type="button" data-portrait-index="4" aria-label="Portrait 5: ICFLEW 2025 BRACU" aria-pressed="false" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all">
+                                <img src="photos/portraits/portrait-icflew-2025.jpg" alt="ICFLEW 2025 BRACU thumbnail" class="w-full h-full object-cover">
+                            </button>
+                            <button type="button" data-portrait-index="5" aria-label="Portrait 6: Cyber Seminar Speaker" aria-pressed="false" class="hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all">
+                                <img src="photos/portraits/portrait-cyber-seminar.jpg" alt="Cyber Seminar Speaker thumbnail" class="w-full h-full object-cover">
+                            </button>
                         </div>
                     </div>
 
@@ -1402,7 +1431,7 @@
                 <div class="bg-white p-6 sm:p-8 rounded-lg shadow-md border border-gray-200 card-hover min-w-0">
                     <h3 class="text-xl font-bold text-gray-900 mb-4">Background</h3>
                     <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-4">
-                        Undergraduate Finance student at <strong>Army Institute of Business Administration</strong> (BUP-affiliated) operating at the intersection of fintech research, academic data systems, and scholarly publishing. Serving as the <strong>first Institutional Research Assistant in 12 years</strong> of Army IBA, Sylhet, <strong>Founding Member</strong> at the Centre for Fintech &amp; Strategic Business Research (CFSBR), and <strong>Founder</strong> of <strong>Algorism Press</strong>.
+                        Undergraduate Finance student at <strong>Army Institute of Business Administration</strong> (BUP-affiliated) operating at the intersection of fintech research, academic data systems, and scholarly publishing. Serving as the <strong>first Institutional Research Assistant in 12 years</strong> of Army IBA, Sylhet, <strong>Founding Member</strong> at the Centre for Fintech &amp; Strategic Business Research (CFSBR), and <strong>Proprietor &amp; Publisher</strong> of <strong>Algorism Press</strong>.
                     </p>
                     <p class="text-gray-700 leading-relaxed text-sm sm:text-base mb-6">
                         Proven track record in engineering open-source computational finance tools (<strong>FinEngine</strong>), modernizing academic journals (<strong>Jalalabad Papers</strong> on OJS 3.5), administering survey pipelines for national grants, and publishing peer-reviewed research.
@@ -1429,7 +1458,7 @@
                             <div class="w-full flex-shrink-0 space-y-3 text-sm sm:text-base" data-year="2026">
                                 <div class="flex items-start gap-3">
                                     <i class="fas fa-book-open text-[#4E6AFF] mt-1"></i>
-                                    <p class="text-gray-700"><strong>Algorism Press &amp; Inside FinEngine:</strong> Founded Algorism Press (Crossref 10.83884) and co-authored <em>Inside FinEngine</em> (ISBN 978-984-2273-00-1) alongside FinEngine (JS/TS, Python, MCP &amp; WP).</p>
+                                    <p class="text-gray-700"><strong>Algorism Press &amp; Inside FinEngine:</strong> Launched Algorism Press as Proprietor &amp; Publisher (Crossref 10.83884) and co-authored <em>Inside FinEngine</em> (ISBN 978-984-2273-00-1) alongside FinEngine (JS/TS, Python, MCP &amp; WP).</p>
                                 </div>
                                 <div class="flex items-start gap-3">
                                     <i class="fas fa-landmark text-[#4E6AFF] mt-1"></i>
@@ -2325,7 +2354,7 @@
                         </div>
                         <h3 class="text-xl font-semibold text-gray-900 mb-1" itemprop="name">Algorism Press</h3>
                         <p class="text-xs text-gray-500 mb-2 font-medium">Code to Print, Research to Global Books</p>
-                        <p class="text-sm font-medium text-[#0F7A4A] mb-3">Founder &amp; Publisher | Independent Scholarly Press</p>
+                        <p class="text-sm font-medium text-[#0F7A4A] mb-3">Proprietor &amp; Publisher | Independent Scholarly Press</p>
                         <p class="text-gray-600 mb-4 text-sm">Independent commercial scholarly publishing venture from Bangladesh operating as a Crossref Member Organization (DOI Prefix 10.83884), launching with <em>Inside FinEngine</em> (ISBN) and the <em>SelenSync</em> monograph.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="bg-[#0F7A4A]/10 text-[#0F7A4A] px-2.5 py-1 rounded-full text-xs font-medium">Crossref DOI: 10.83884</span>
@@ -2814,6 +2843,86 @@
                 <h2 class="text-3xl sm:text-4xl font-bold text-[#4E6AFF] mb-1 section-heading">Photo Gallery</h2>
                 <p class="text-gray-600 text-base">Visual highlights from international conferences, hackathons, and academic achievements</p>
             </div>
+
+            <!-- 2026 Academic, Cyber & Leadership Moments -->
+            <div class="mb-6 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-5xl mx-auto mb-2 text-center">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1">2026 Academic, Cyber &amp; Leadership Moments <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#4E6AFF] text-white ml-2"><i class="fas fa-camera mr-1"></i> 2026 Highlights</span></h3>
+                    <p class="text-gray-600">ICPS 2026 (SUST), Army IBA Working Paper Series Launch, Defense Cyber Seminar &amp; Industry Visits</p>
+                </div>
+
+                <div class="relative overflow-hidden group touch-pan-x rounded-xl">
+                    <button class="absolute left-1 top-1/2 transform -translate-y-1/2 z-10 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all duration-200 opacity-0 group-hover:opacity-100 md:opacity-100" onclick="scrollGallery('moments2026', 'left')">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="absolute right-1 top-1/2 transform -translate-y-1/2 z-10 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all duration-200 opacity-0 group-hover:opacity-100 md:opacity-100" onclick="scrollGallery('moments2026', 'right')">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <div class="flex gallery-scroll-container moments2026-gallery" id="moments2026-gallery" data-direction="left" data-original-count="10">
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/armyiba-working-paper-launch.jpg" data-alt="Launching Student Working Paper Series Vol 1 Issue 1 at Army IBA Sylhet">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">1/10</div>
+                                <img src="photos/moments2026/armyiba-working-paper-launch.jpg" alt="Launching Student Working Paper Series Vol 1 Issue 1 at Army IBA Sylhet" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/armyiba-ijsmr-presentation.jpg" data-alt="Presenting IJSMR and DOI 10.71214/aibaswps.v1i1w1 at Army IBA Auditorium">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">2/10</div>
+                                <img src="photos/moments2026/armyiba-ijsmr-presentation.jpg" alt="Presenting IJSMR and DOI at Army IBA" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/icps2026-poster.jpg" data-alt="Presenting Cyber Incidents in Asia poster at ICPS 2026, SUST">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">3/10</div>
+                                <img src="photos/moments2026/icps2026-poster.jpg" alt="ICPS 2026 poster presentation at SUST" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/icps2026-certificate.jpg" data-alt="Certificate of Presentation at ICPS 2026, SUST">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">4/10</div>
+                                <img src="photos/moments2026/icps2026-certificate.jpg" alt="ICPS 2026 Certificate of Presentation" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/icps2026-banner.jpg" data-alt="At 2nd International Conference of Physical Sciences (ICPS 2026), SUST">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">5/10</div>
+                                <img src="photos/moments2026/icps2026-banner.jpg" alt="ICPS 2026 SUST conference banner" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/cyber-seminar-2026.jpg" data-alt="Speaking at Bangladesh Army Cyber Security Seminar">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">6/10</div>
+                                <img src="photos/moments2026/cyber-seminar-2026.jpg" alt="Speaking at Cyber Security Seminar" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/industry-visit-2026.jpg" data-alt="Speaking at PRAN-RFL Industry Visit 2026 with AIBA Career Club">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">7/10</div>
+                                <img src="photos/moments2026/industry-visit-2026.jpg" alt="Industry Visit 2026 PRAN-RFL" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/defense-tech-visit.jpg" data-alt="Inspecting portable communication and RF jamming equipment at Defense Exhibition">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">8/10</div>
+                                <img src="photos/moments2026/defense-tech-visit.jpg" alt="Defense technology exhibition inspection" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/sust-data-center.jpg" data-alt="At SUST Data Center & ICT Cell during December 2026 collaboration">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">9/10</div>
+                                <img src="photos/moments2026/sust-data-center.jpg" alt="Data Center and ICT Cell visit" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0 w-80 md:w-96 mx-2">
+                            <div class="relative bg-white p-3 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl hover:scale-105 transition-all duration-300 cursor-pointer gallery-item group" data-src="photos/moments2026/dhaka-marathon.jpg" data-alt="Dhaka International Marathon (Bib 70540) organized by Bangladesh Army">
+                                <div class="absolute top-2 right-2 bg-black bg-opacity-75 text-white text-xs font-bold px-2 py-1 rounded-full z-10">10/10</div>
+                                <img src="photos/moments2026/dhaka-marathon.jpg" alt="Dhaka International Marathon Bib 70540" class="w-full h-64 object-contain rounded-lg bg-gray-50" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
             
             <!-- ICCBM 2025 - Clockwise Movement -->
             <div class="mb-4 px-4 sm:px-6 lg:px-8">
@@ -3049,7 +3158,7 @@
                                 <h3 class="text-xl font-bold text-gray-900">Algorism Press</h3>
                                 <p class="text-base font-semibold text-[#0F7A4A] flex items-center gap-2 mt-0.5">
                                     <i class="fas fa-book-open text-sm"></i>
-                                    <span>Founder &amp; Publisher (Crossref Prefix: 10.83884)</span>
+                                    <span>Proprietor &amp; Publisher (Crossref Prefix: 10.83884)</span>
                                 </p>
                             </div>
                         </div>
@@ -3063,7 +3172,7 @@
                     <ul class="space-y-2.5 text-sm sm:text-base text-gray-700">
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#0F7A4A] mt-1 flex-shrink-0 text-xs"></i>
-                            <span>Founded an independent commercial scholarly publishing venture from Bangladesh (<a href="https://algorismpress.com.bd" target="_blank" rel="noopener noreferrer" class="text-[#0F7A4A] hover:underline font-medium">algorismpress.com.bd</a>) with Crossref Member status (DOI prefix 10.83884).</span>
+                            <span>Established an independent commercial scholarly publishing venture from Bangladesh (<a href="https://algorismpress.com.bd" target="_blank" rel="noopener noreferrer" class="text-[#0F7A4A] hover:underline font-medium">algorismpress.com.bd</a>) as Proprietor &amp; Publisher with Crossref Member status (DOI prefix 10.83884).</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fas fa-check-circle text-[#0F7A4A] mt-1 flex-shrink-0 text-xs"></i>
@@ -3281,7 +3390,7 @@
                             <h3 class="text-base font-bold text-gray-900 mb-2 leading-snug min-h-[3rem] flex items-center">Algorism Press</h3>
                             <div class="flex items-center justify-center gap-1.5 text-xs text-white bg-[#0F7A4A] px-3 py-1.5 rounded-full font-semibold mb-3 shadow-sm">
                                 <i class="fas fa-book-open"></i>
-                                <span>Founder &amp; Publisher</span>
+                                <span>Proprietor &amp; Publisher</span>
                             </div>
                             <p class="text-sm text-gray-600 leading-relaxed flex-grow">Independent scholarly &amp; technical press operating under Crossref DOI prefix 10.83884, publishing <strong>Inside FinEngine</strong> (ISBN) and monographs.</p>
                         </div>
@@ -4289,7 +4398,7 @@
 
         // Initialize galleries with infinite scroll
         function initGalleryInfiniteScroll() {
-            const galleries = ['iccbm', 'nasa', 'icflew'];
+            const galleries = ['moments2026', 'iccbm', 'nasa', 'icflew'];
             
             galleries.forEach(galleryId => {
                 const gallery = document.getElementById(`${galleryId}-gallery`);
@@ -4443,7 +4552,7 @@
             // Initialize infinite scroll for all galleries
             initGalleryInfiniteScroll();
             
-            const galleries = ['iccbm', 'nasa', 'icflew'];
+            const galleries = ['moments2026', 'iccbm', 'nasa', 'icflew'];
             
             galleries.forEach(galleryId => {
                 const gallery = document.getElementById(`${galleryId}-gallery`);
@@ -4882,6 +4991,62 @@
             if (achBtn2025) achBtn2025.addEventListener('click', () => setAchievementSlide(1));
             if (achPrev) achPrev.addEventListener('click', () => setAchievementSlide(achIndex - 1));
             if (achNext) achNext.addEventListener('click', () => setAchievementSlide(achIndex + 1));
+
+            // Hero Multi-Portrait Profile Switcher
+            const heroPortraits = [
+                { src: 'photos/rsz_rafi_img_01.jpg', alt: 'Md Golam Mubasshir Rafi in Army IBA blazer' },
+                { src: 'photos/portraits/portrait-campus-2026.jpg', alt: 'Md Golam Mubasshir Rafi at Army IBA campus' },
+                { src: 'photos/portraits/portrait-formal-2026.jpg', alt: 'Md Golam Mubasshir Rafi formal portrait 2026' },
+                { src: 'photos/portraits/portrait-icps-2026.jpg', alt: 'Md Golam Mubasshir Rafi at ICPS 2026 SUST' },
+                { src: 'photos/portraits/portrait-icflew-2025.jpg', alt: 'Md Golam Mubasshir Rafi at ICFLEW 2025 BRAC University' },
+                { src: 'photos/portraits/portrait-cyber-seminar.jpg', alt: 'Md Golam Mubasshir Rafi speaking at Cyber Security Seminar' }
+            ];
+            const portraitMain = document.getElementById('hero-portrait-main');
+            const portraitPrev = document.getElementById('hero-portrait-prev');
+            const portraitNext = document.getElementById('hero-portrait-next');
+            const portraitThumbs = document.querySelectorAll('.hero-thumb-btn');
+            const portraitWrapper = document.getElementById('hero-portrait-switcher');
+            let portraitIndex = 0;
+            let portraitTimer = null;
+
+            function setHeroPortrait(nextIdx) {
+                if (!portraitMain || heroPortraits.length === 0) return;
+                portraitIndex = (nextIdx + heroPortraits.length) % heroPortraits.length;
+                const item = heroPortraits[portraitIndex];
+                portraitMain.style.opacity = '0.35';
+                setTimeout(() => {
+                    portraitMain.src = item.src;
+                    portraitMain.alt = item.alt;
+                    portraitMain.style.opacity = '1';
+                }, 120);
+                portraitThumbs.forEach((btn, idx) => {
+                    const active = idx === portraitIndex;
+                    btn.className = active
+                        ? 'hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-[#4E6AFF] ring-2 ring-[#4E6AFF]/30 transition-all scale-105'
+                        : 'hero-thumb-btn w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 opacity-75 hover:opacity-100 transition-all';
+                    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+                });
+            }
+
+            function startPortraitAutoRotate() {
+                if (portraitTimer) clearInterval(portraitTimer);
+                portraitTimer = setInterval(() => setHeroPortrait(portraitIndex + 1), 5500);
+            }
+
+            if (portraitPrev) portraitPrev.addEventListener('click', () => { setHeroPortrait(portraitIndex - 1); startPortraitAutoRotate(); });
+            if (portraitNext) portraitNext.addEventListener('click', () => { setHeroPortrait(portraitIndex + 1); startPortraitAutoRotate(); });
+            portraitThumbs.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const idx = parseInt(btn.dataset.portraitIndex || '0', 10);
+                    setHeroPortrait(idx);
+                    startPortraitAutoRotate();
+                });
+            });
+            if (portraitWrapper) {
+                portraitWrapper.addEventListener('mouseenter', () => { if (portraitTimer) clearInterval(portraitTimer); });
+                portraitWrapper.addEventListener('mouseleave', startPortraitAutoRotate);
+                startPortraitAutoRotate();
+            }
         });
 
         // Function to hide the construction banner
